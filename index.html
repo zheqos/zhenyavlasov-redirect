@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting to https://vla.so/</title>
+    <link rel="canonical" href="https://vla.so/" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content="0; url=https://vla.so/" />
+    <script>
+      (function () {
+        var target = "https://vla.so/".replace(/\/+$/, "");
+        var path = location.pathname.replace(/^\/+/, "");
+        var url = path ? target + "/" + path : target + "/";
+        location.replace(url + location.search + location.hash);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to <a href="https://vla.so/">https://vla.so/</a>…</p>
+  </body>
+</html>
